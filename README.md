@@ -35,12 +35,6 @@ A disease-surveillance backend for structured outbreak-data ingestion, validatio
 
 A retrieval-augmented generation (RAG) application that lets users ask questions about PDF documents and view retrieved source references.
 
-### Additional Analytics Work
-
-**Disease Trend Dashboard — Power BI**
-
-A dashboard project exploring disease cases by disease, reporting month and district, including confirmed-versus-suspected comparisons and drill-through pages. The repository is currently access-restricted while source-data sharing permissions are reviewed.
-
 ---
 
 ## Technical Skills
