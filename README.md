@@ -1,68 +1,57 @@
 # Hi, I'm Ashiba B 👋
 
-### Data Analytics | Business Intelligence | Applied AI
+### Data Analyst | Excel • SQL • Power BI • Python
 
-I work with data to answer business questions, build clear dashboards and develop practical data-driven applications.
+I work with operational and business data to improve data quality, prepare reliable reports and turn information into useful insights.
 
-My experience includes public-health data management, data validation, MIS reporting and Power BI dashboard development. I use SQL, Power BI, Excel and Python, and I am building applied AI projects with Python, LangChain and retrieval-augmented generation (RAG).
+My professional experience includes data management at the National Health Mission (NHM), where I handled data cleaning and validation, MIS reporting and Power BI dashboard development. I also build portfolio projects focused on retail sales, customer analysis and business intelligence.
 
-- **Focus:** Data Analytics, Business Intelligence, Reporting and Applied AI
-- **Core tools:** SQL, MySQL, Power BI, DAX, Power Query, Excel, Python and Pandas
-- **Applied AI:** LangChain, ChromaDB, Hugging Face, FastAPI and LLM APIs
-- **Domain exposure:** Public health, disease surveillance, sales and operational reporting
-- **Roles of interest:** Data Analyst, BI Analyst, Reporting Analyst and Business Analyst
+- **Core strengths:** Data validation, data cleaning, MIS reporting, KPI analysis and dashboard development
+- **Analytics tools:** Microsoft Excel, SQL, MySQL, Power BI, Power Query and DAX
+- **Programming:** Python, Pandas, NumPy and Matplotlib
+- **Areas of interest:** Data Analytics, Business Intelligence, Reporting and Business Analysis
 
 ---
 
 ## Featured Projects
 
-### 1. [OutbreakIQ — Disease Surveillance & Early Warning Intelligence System](https://github.com/ash-sheik/OutbreakIQ)
-**Python · FastAPI · MySQL · Pandas · Data Quality · Rule-based Anomaly Detection**
-
-An ongoing disease-surveillance application focused on structured outbreak data ingestion, validation, source traceability, trend analysis and explainable rule-based alerts.
-
-### 2. [DocMind — AI-Powered Document Intelligence](https://github.com/ash-sheik/DocMind)
-**Python · LangChain · Streamlit · ChromaDB · Hugging Face · Groq**
-
-A RAG-based application that lets users ask questions about PDF documents and inspect retrieved source references.
-
-### 3. [Disease Trend Dashboard](https://github.com/ash-sheik/disease-trend-dashboard-power-bi)
-**Power BI · Power Query · DAX · Public Health Analytics**
-
-Interactive dashboard exploring disease cases by disease, month and district. Public sharing of the report and data is subject to source permissions.
-
-### 4. [Coffee Sales Analysis](https://github.com/ash-sheik/coffee-sales-analysis-power-bi)
-**Power BI · Excel · Business Intelligence**
-
-Dashboard exploring sales trends, transactions, product performance and time-of-day patterns.
-
-### 5. [Retail Sales & Customer Analysis](https://github.com/ash-sheik/retail-sales-customer-analysis-sql)
+### 1. [Retail Sales Performance & Customer Analysis](https://github.com/ash-sheik/retail-sales-customer-analysis-sql)
 **SQL · MySQL · Business Analysis**
 
-Relational SQL project covering retail sales, customers, products, categories, orders and payment analysis.
+A relational SQL project using customer, product, category, order and payment tables. It explores revenue, monthly sales, product and category performance, customer purchasing behaviour, state-wise sales, payment methods, inactive customers and spend-based customer segments.
 
-### 6. [NYC Airbnb Market Analysis](https://github.com/ash-sheik/nyc-airbnb-market-analysis-power-bi)
-**Power BI · DAX · Data Visualization**
+### 2. [Coffee Sales Analysis](https://github.com/ash-sheik/coffee-sales-analysis-power-bi)
+**Power BI · Excel · Data Visualization**
 
-Explores listing distribution, pricing, room types, host activity and neighbourhood patterns in New York City.
+An interactive report exploring coffee sales over time, transaction patterns, product performance and sales by time-of-day category.
 
-### Additional Projects
+### 3. [OutbreakIQ — Disease Surveillance & Early Warning Intelligence System](https://github.com/ash-sheik/OutbreakIQ)
+**Python · FastAPI · MySQL · Pandas · Data Quality**
 
-- [Crypto Market Sentiment & Trading Performance](https://github.com/ash-sheik/crypto-sentiment-trading-analysis) — exploratory Python analysis of sentiment and trading outcomes.
-- [NBA Player Roster & Salary Analysis](https://github.com/ash-sheik/nba-player-roster-salary-analysis-python) — an earlier Python notebook project; currently under review because the repository dataset is NBA player data rather than employee data.
-- [Library Management System](https://github.com/ash-sheik/library-management-system-sql) — relational database design and SQL business queries.
+A disease-surveillance backend for structured outbreak-data ingestion, validation, source traceability, weekly trend analysis and explainable rule-based alerts. It also includes an AI-assisted investigation-brief workflow.
+
+### 4. [DocMind — AI-Powered Document Intelligence](https://github.com/ash-sheik/DocMind)
+**Python · Streamlit · LangChain · ChromaDB · Hugging Face · Groq**
+
+A retrieval-augmented generation (RAG) application that lets users ask questions about PDF documents and view retrieved source references.
+
+### Additional Analytics Work
+
+**Disease Trend Dashboard — Power BI**
+
+A dashboard project exploring disease cases by disease, reporting month and district, including confirmed-versus-suspected comparisons and drill-through pages. The repository is currently access-restricted while source-data sharing permissions are reviewed.
 
 ---
 
 ## Technical Skills
 
-| Area | Tools and concepts |
+| Area | Skills |
 |---|---|
+| Spreadsheets | Microsoft Excel, PivotTables, XLOOKUP, VLOOKUP, SUMIFS, COUNTIFS |
+| Business intelligence | Power BI, Power Query, DAX, KPI reporting, dashboard development |
+| Databases | SQL, MySQL, joins, aggregations, subqueries, data modelling |
 | Data analysis | Python, Pandas, NumPy, exploratory data analysis |
-| Business intelligence | Power BI, DAX, Power Query, dashboard design |
-| Databases | SQL, MySQL, joins, aggregations, subqueries |
-| Spreadsheets | Excel, PivotTables, XLOOKUP, VLOOKUP, SUMIFS |
-| Visualization | Matplotlib, Seaborn, Power BI |
+| Visualization | Power BI, Matplotlib |
 | Applied AI | RAG, LangChain, ChromaDB, Hugging Face, FastAPI |
 
 ---
@@ -83,6 +72,4 @@ Explores listing distribution, pricing, room types, host activity and neighbourh
 - [LinkedIn](https://www.linkedin.com/in/ashiba-data-analyst)
 - [GitHub](https://github.com/ash-sheik)
 
-*Open to opportunities in Data Analytics, Business Intelligence, Reporting and related analyst roles.*
-
-> Contact email will be added after verification.
+*Open to opportunities in Data Analytics, Business Intelligence, MIS Reporting and Business Analysis.*
